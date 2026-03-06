@@ -1,0 +1,11 @@
+# Dependencies
+node_modules
+.next
+
+# Env (tokens)
+.env
+.env.local
+.env.*.local
+
+# Instance data (Fly app ids, tokens)
+.data
